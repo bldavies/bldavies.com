@@ -1,6 +1,6 @@
 function show_abstract_toggle(id) {
   t = document.getElementById(id.concat('-abstract-toggle'))
-  t.style.display = "inline-block"
+  t.style.display = "inline"
 }
 
 function toggle_abstract(id) {
@@ -11,9 +11,9 @@ function toggle_abstract(id) {
     a.style.display = "none";
   }
   var t = document.getElementById(id.concat('-abstract-toggle'))
-  if (t.innerHTML == "Abstract [+]") {
-    t.innerHTML = "Abstract [-]";
+  if (t.innerHTML == "Abstract ⏵") {
+    t.innerHTML = "Abstract ⏷";
   } else {
-    t.innerHTML = "Abstract [+]";
+    t.innerHTML = "Abstract ⏵";
   }
 }
