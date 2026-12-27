@@ -1,16 +1,15 @@
 - id: D6
   title: Course design in the age of AI
-  date: 2026-09-26
+  date: 2026-12-27
   type: wp
   url: https://bldavies.com/cdai.pdf
   abstract: |
-    I develop a model of learning-by-doing and course design, and use it to study the impacts of artificial intelligence (AI).
-    A myopic student faces a sequence of tasks that he can work on or delegate to AI.
-    Work requires costly effort but builds skill; delegation requires no effort but builds no skill.
-    A teacher designs the task sequence ("course") to maximize the student's skill development, given his choices to work or delegate.
-    Without AI, the teacher makes earlier tasks more effort-intensive and later tasks more skill-intensive.
-    With AI, the teacher must redesign early tasks to induce effort, leading to less skill development.
-    If AI complements effort, then improvements in AI quality make high-skill students learn faster but low-skill students learn slower.
+    I model the impacts of artificial intelligence (AI) on student learning and optimal course design.
+    A myopic student faces a sequence of tasks he can work on, which builds skill but requires costly effort, or delegate to AI.
+    A teacher designs the sequence to maximize the student's skill development.
+    Without AI, earlier tasks are more effort-intensive and later tasks more skill-intensive.
+    With AI, the teacher distorts early tasks to prevent delegation and the student develops less skill.
+    When AI complements effort, AI quality improvements make high-skill students learn faster but low-skill students learn more slowly.
 - id: DS1
   title: The value of conceptual knowledge
   coauthors: "[Anirudh Sankar](https://sites.google.com/view/anirudh-sankar)"
